@@ -43,12 +43,14 @@ Interactive widgets:
 ## 🛠️ Tech Stack
 
 - **Framework:** Next.js 15 (App Router)
-- **Styling:** TailwindCSS 4
+- **Rendering:** SSG + ISR (Incremental Static Regeneration)
+- **Styling:** TailwindCSS 3
 - **Animations:** Framer Motion
 - **Content:** MDX support
 - **Icons:** Lucide React
 - **Language:** TypeScript
 - **Deployment:** Vercel
+- **SEO:** JSON-LD Structured Data, Enhanced Metadata
 
 ## 🚀 Getting Started
 
@@ -106,6 +108,17 @@ sinalab/
 - **Responsive Design** - Mobile-first approach
 - **Dark Theme** - Optimized for developer eyes
 - **Custom Scrollbar** - Branded scrolling experience
+
+## ⚡ Performance & SEO
+
+- **Static Site Generation (SSG)** - Pre-rendered at build time
+- **Incremental Static Regeneration (ISR)** - Auto-updates every hour
+- **JSON-LD Structured Data** - Enhanced search engine visibility
+- **Open Graph & Twitter Cards** - Beautiful social sharing
+- **Optimized Metadata** - Complete SEO coverage
+- **API Routes** - Ready for dynamic data integration
+
+See [RENDERING-STRATEGY.md](./RENDERING-STRATEGY.md) for detailed architecture.
 
 ## 🔮 Future Enhancements
 
